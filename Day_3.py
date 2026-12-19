@@ -52,17 +52,12 @@ def ascending_order():
         lst.append(int(input()))
 
     print("List : ",lst)
-    ordered_list = []
 
-    for i in range(len(lst)):
-        min = lst[0]
-        for j in lst:
-            if j<min:
-                min = j
+    for i in range(n):
+        for j in range(n-1):
+            if lst[j] > lst[j+1]:
+                lst[j], lst[j+1] = lst[j+1], lst[j]
 
-        ordered_list.append(min)
-        lst.remove(min)
-
-    print("Ascending order of the list is : ",ordered_list)
+    print("Ascending order of the list is : ",lst)
 
 ascending_order()
