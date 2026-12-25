@@ -22,7 +22,7 @@ def pattern6():
 
 """
 
-pattern6()
+#pattern6()
 
 
 def pattern7():
@@ -54,7 +54,7 @@ def pattern7():
 
 """
 
-pattern7()
+#pattern7()
 
 
 def pattern8():
@@ -87,17 +87,18 @@ def pattern8():
 
 """
 
-pattern8()
+#pattern8()
 
 
 def pattern9():
-    st = int(input("Enter the starting number: "))
-    end = int(input("Enter the ending number: "))
+    n = int(input("Enter the number of inputs: "))
+    for i in range(n):
+        rows = int(input("Enter the number of rows: "))
 
-    for i in range(1,end+1):
-        for j in range(i):
-            print(i,end = " ")
-        print()
+        for j in range(1, rows+1):
+            for k in range(j):
+                print(j,end = " ")
+            print()
 """
 
 1
